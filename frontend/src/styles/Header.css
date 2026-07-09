@@ -1,9 +1,11 @@
 header {
 	background-image: url("https://thumb.canalplus.pro/http/unsafe/1440x810/filters:quality(80)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/106774299");
 	background-size: cover;
-	background-position: center;
+	background-repeat: no-repeat;
+	background-position: start;
 	position: relative;
 	height: 100%;
+	width: 100%;
 }
 
 nav {
@@ -16,7 +18,8 @@ nav {
 }
 
 .hero-content {
-	background-color: rgba(0, 0, 0, 0.385);
+	/* background-color: rgba(0, 0, 0, 0.385); */
+	background: linear-gradient(to bottom, rgba(0, 0, 0, 0.385), rgba(0, 0, 0));
 	height: 100vh;
 	width: 100%;
 	display: flex;
