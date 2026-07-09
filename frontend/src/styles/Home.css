@@ -1,0 +1,39 @@
+main {
+	height: 100vh;
+	padding: 2rem;
+	background-color: black;
+}
+
+section {
+	display: flex;
+	flex-direction: column;
+}
+
+.cards-wrapper {
+	position: relative;
+}
+
+section .cards {
+	display: flex;
+	gap: 4rem;
+	overflow-x: auto;
+	overflow-y: hidden;
+	scroll-behavior: smooth;
+	padding-right: 2rem;
+	scrollbar-width: none;
+	padding: 2rem;
+}
+
+section .cards::-webkit-scrollbar {
+	display: none;
+}
+
+.cards-wrapper .gradient {
+	position: absolute;
+	top: 0;
+	right: 0;
+	height: 100%;
+	width: 6rem;
+	background: linear-gradient(to right, rgba(0, 0, 0, 0), black);
+	pointer-events: none;
+}

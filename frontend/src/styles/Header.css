@@ -15,10 +15,10 @@ nav {
 
 	background-color: rgba(0, 0, 0, 0.877);
 	padding: 1rem;
+	transition: 3s;
 }
 
 .hero-content {
-	/* background-color: rgba(0, 0, 0, 0.385); */
 	background: linear-gradient(to bottom, rgba(0, 0, 0, 0.385), rgba(0, 0, 0));
 	height: 100vh;
 	width: 100%;
@@ -44,8 +44,4 @@ nav {
 .search-bar {
 	padding: 0.5rem;
 	background-color: rgba(255, 255, 255, 0.1);
-}
-
-main {
-	height: 100vh;
 }
