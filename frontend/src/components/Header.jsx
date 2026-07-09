@@ -11,8 +11,8 @@ export default function Header() {
 						<img src={Logo} alt="Logo" className="h-9" />
 						<h1 className="text-5xl font-bold text-yellow-500">Aurea</h1>
 
-						<ul className="flex flex-row gap-4 text-white text-lg ml-auto items-center justify-center">
-							<li className="list-none items-center justify-center underline ring-offset-4">
+						<ul className="flex flex-row gap-4 text-gray-300 text-lg ml-auto items-center justify-center">
+							<li className="list-none items-center justify-center">
 								<a href="#">Accueil</a>
 							</li>
 							<li className="list-none items-center justify-center">
